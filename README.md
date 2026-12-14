@@ -2,6 +2,8 @@
 
 Full-stack MERN (**MongoDB + Express/Node.js + React**) application for tracking Codeforces solved problems, DSA topic clarity (`Strong` / `Medium` / `Weak` / `To Learn`), rating ceilings per topic, contest upsolving, and blind practice drills.
 
+https://cf-tracker-zeta.vercel.app/
+
 ## Architecture
 
 - **`server/` (Node.js + Express + Mongoose)**
